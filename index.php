@@ -16,7 +16,7 @@ $name = $_GET["name"];
  </head>
  <body>
    <p>
-       <?php echo "Du har valt index nr $index"; ?>
+       <?php echo "Hej $name, du har valt index nr $index"; ?>
    </p>
  </body>
  </html>
