@@ -1,6 +1,10 @@
  <?php
 
 $index = $_GET["index"];
+
+$name = $_GET["name"];
+
+
  ?>
 
  <!DOCTYPE html>
