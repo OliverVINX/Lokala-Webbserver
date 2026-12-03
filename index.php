@@ -15,8 +15,11 @@ $name = $_GET["name"];
     <title>Webbserver[LOKALT]</title>
  </head>
  <body>
-   <p>
-       <?php echo "Hej $name, du har valt index nr $index"; ?>
-   </p>
+<form method="POST"> 
+  <input type="text">
+<input type="password">
+<button type="submit">Logga in</button>
+</form>
+
  </body>
  </html>
