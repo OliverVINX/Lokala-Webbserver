@@ -1,9 +1,6 @@
  <?php
 
-$name = "Oliver"; //Deklarerar en variabel
-
-echo $value; // Skriver värdet i HTML-koden
-
+$index = $_GET["index"];
  ?>
 
  <!DOCTYPE html>
@@ -15,7 +12,7 @@ echo $value; // Skriver värdet i HTML-koden
  </head>
  <body>
    <p>
-       <?php echo "Hej $name"; ?>
+       <?php echo "Du har valt index nr $index"; ?>
    </p>
  </body>
  </html>
