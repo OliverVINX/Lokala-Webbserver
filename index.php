@@ -17,7 +17,7 @@ echo $password;
  </head>
  <body>
 <form method="POST"> 
-  <input type="text" name="username">
+  <input type="text" name="username" placeholder="Användarnamn">
 <input type="password">
 <button type="submit">Logga in</button>
 </form>
