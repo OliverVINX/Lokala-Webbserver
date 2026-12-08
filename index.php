@@ -3,7 +3,7 @@
 $username = $_POST["username"];
 $password = $_POST["password"];
 
-$password = "Sture2025";
+$password = password_hash($password, PASSWORD_DEFAULT);
 echo $username;
 echo $password;
  ?>
