@@ -1,12 +1,15 @@
  <?php
 $name = "Oliver";
- $username = $_POST["Oliver"];
+ $username = $_POST["username"];
  $password = $_POST["password"];
 
  echo $username;
  echo $password;
 
- $_GET["username"] = $username;
+ $_GET["Ädla"] = $password;
+ $password = $_GET["password"];
+
+ $_GET["Oliver"] = $username;
  $name = $_GET["username"];
   ?>
 
