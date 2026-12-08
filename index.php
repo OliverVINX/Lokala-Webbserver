@@ -1,28 +1,32 @@
  <?php
  session_start();
 
- if ($_SERVER["REQUEST_METHOD"] === "POST") {
-     $username = trim($_POST["username"] ?? "");
-     $password = $_POST["password"] ?? "";
+ if (isset($_POST["create"])) {
+     $username = $_POST["username"];
+     $password = $_POST["password"];
 
-     if (isset($_POST["create"])) {
-         if ($username !== "" && $password !== "") {
-             $_SESSION["username"] = $username;
-             $_SESSION["password"] = $password;
-         }
+     if ($username != "" && $password != "") {
+         $_SESSION["username"] = $username;
+         $_SESSION["password"] = $password;
+         echo "<p>Användaren är skapad.</p>";
      }
+ }
 
-     if (isset($_POST["login"])) {
+ if (isset($_POST["login"])) {
+     $username = $_POST["username"];
+     $password = $_POST["password"];
+
+     if (isset($_SESSION["username"]) && isset($_SESSION["password"])) {
          if (
-             $username === ($_SESSION["username"] ?? "") &&
-             $password === ($_SESSION["password"] ?? "")
+             $username == $_SESSION["username"] &&
+             $password == $_SESSION["password"]
          ) {
              echo "<h1>Välkommen</h1>";
              exit;
-         } else {
-             echo "<p>Fel användarnamn eller lösenord.</p>";
          }
      }
+
+     echo "<p>Fel användarnamn eller lösenord.</p>";
  }
  ?>
  <!DOCTYPE html>
