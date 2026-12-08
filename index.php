@@ -7,7 +7,7 @@
  echo $password;
 
  $_GET["username"] = $username;
- 
+ $name = $_GET["username"];
   ?>
 
   <!DOCTYPE html>
