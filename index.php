@@ -5,6 +5,9 @@
 
  echo $username;
  echo $password;
+
+ $_GET["username"] = $username;
+ 
   ?>
 
   <!DOCTYPE html>
