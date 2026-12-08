@@ -1,6 +1,6 @@
  <?php
 $name = "Oliver";
- $username = $_POST["username"];
+ $username = $_POST["Oliver"];
  $password = $_POST["password"];
 
  echo $username;
