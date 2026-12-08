@@ -1,5 +1,12 @@
  <?php
 $name = "Oliver";
+
+$username = "Oliver";
+
+$lösenord = "Ädla";
+
+$password = "Ädla";
+
  $username = $_POST["username"];
  $password = $_POST["password"];
 
