@@ -1,10 +1,14 @@
 <?php
+
+$rätt_lösenord = "ABC123_"; //Detta är det rätta lösenordet
+
+
 session_start();
 
 $namn = "";
 
 
-$rätt_lösenord = "ABC123_"; //Detta är det rätta lösenordet
+
 
 if(isset($_SESSION["logged_in"])){
            $namn = $_SESSION["name"];
@@ -38,6 +42,13 @@ if(isset($_SESSION["logged_in"])){
   <title>Local_Webbserver</title>
 </head>
 <body>
-  
+
+<?php if(!isset($_SESSION["Logged_in"])): ?>
+     <form action="index.php" method="POST">
+       <input type="text" name="username" placeholder="Användarnamn" >     
+       <input type="password" name="password" placeholder="Lösenord">
+       <button type="submit">Logga in</button>
+     </form>
+   <?php endif; ?>
 </body>
 </html>
