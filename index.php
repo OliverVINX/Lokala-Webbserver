@@ -1,9 +1,9 @@
 <?php
-
 session_start();
 
 $inmatat_lösenord = $_GET["password"]; // Assosiative array. //Nykeln är password. //Värdet är det som användaren skriver in i URL:en
 $rätt_lösenord = "ABC123_"; //Detta är det rätta lösenordet
+$namn = $_GET["name"]; //Assosiative array. //Nykeln är name. //Värdet är det som användaren skriver in i URL:en
 
 if(isset($_SESSION["logged_in"])){
            echo "Du är inloggad"; //Om användaren redan är inloggad eller loggar in så kommer detta meddelande att visas
