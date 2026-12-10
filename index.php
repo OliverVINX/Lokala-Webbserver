@@ -1,7 +1,7 @@
 <?php
 session_start();
 
-$namn = ""
+$namn = "";
 
 
 $rätt_lösenord = "ABC123_"; //Detta är det rätta lösenordet
