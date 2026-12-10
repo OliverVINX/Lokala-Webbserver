@@ -26,6 +26,12 @@ if(isset($_SESSION["logged_in"])) {
 </head>
 <body>
 
+<?php if(isset($_SESSION["logged_in"])): ?>
+      <h1>
+        Välkommen, <?php echo $username; ?>
+      </h1>
+  <?php endif; ?>
+
 <?php if(!isset($_SESSION["logged_in"])): ?>
      <form action="index.php" method="POST">
        <input type="text" name="username" placeholder="Användarnamn" >     
