@@ -1,6 +1,7 @@
 <?php
 
 $inmatat_lösenord = $_GET["password"]; // Assosiative array. //Nykeln är password. //Värdet är det som användaren skriver in i URL:en
+$rätt_lösenord = "ABC123_"; //Detta är det rätta lösenordet
 
 if($inmatat_lösenord == $rätt_lösenord) {
     //Logga in användaren
