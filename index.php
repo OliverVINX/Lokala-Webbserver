@@ -11,6 +11,10 @@ if($_SERVER["REQUEST_METHOD"] == "POST") {
     $_SESSION["username"] = $username;
   }
 }
+
+if(isset($_SESSION["logged_in"])) {
+  $username = $_SESSION["username"];
+}
 ?>
 
 <!DOCTYPE html>
@@ -22,7 +26,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST") {
 </head>
 <body>
 
-<?php if(!isset($_SESSION["Logged_in"])): ?>
+<?php if(!isset($_SESSION["logged_in"])): ?>
      <form action="index.php" method="POST">
        <input type="text" name="username" placeholder="Användarnamn" >     
        <input type="password" name="password" placeholder="Lösenord">
