@@ -10,6 +10,8 @@ if($inmatat_lösenord == $rätt_lösenord) {
 } else { 
   echo "Fel lösenord"; //Om användaren skriver in fel lösenord så kommer detta meddelande att visas
 }
+}else {
+  echo "Vänligen skriv ditt lösenord";
 }
 
 ?>
