@@ -11,7 +11,6 @@ if(isset($_SESSION["logged_in"])){
   if(isset($_GET["password"])){
       if($inmatat_lösenord == $rätt_lösenord) { //Logga in användaren
             $_SESSION["logged_in"] = true;
-           echo "Du har loggat in"; //Om användaren skriver in rätt lösenord så kommer detta meddelande att visas
         } else { 
             echo "Fel lösenord"; //Om användaren skriver in fel lösenord så kommer detta meddelande att visas
         }
