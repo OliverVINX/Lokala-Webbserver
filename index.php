@@ -5,6 +5,8 @@ $rätt_lösenord = "ABC123_"; //Detta är det rätta lösenordet
 
 if($inmatat_lösenord == $rätt_lösenord) {
     //Logga in användaren
+    echo "Du har loggat in";
+
 }
 
 ?>
