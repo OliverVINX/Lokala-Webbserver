@@ -35,6 +35,7 @@ if(isset($_SESSION["logged_in"])) {
       <h1>
         Välkommen, <?php echo $username; ?>
       </h1>
+      <a href="logout.php">Logga ut</a>
   <?php endif; ?>
 
 <?php if(!isset($_SESSION["logged_in"])): ?>
