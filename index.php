@@ -2,6 +2,8 @@
 session_start();
 $correctPassword = "ABC123_";
 
+$messege = "";
+
 if($_SERVER["REQUEST_METHOD"] == "POST") {
   $username = $_POST["username"];
   $password = $_POST["password"];
@@ -9,6 +11,9 @@ if($_SERVER["REQUEST_METHOD"] == "POST") {
     // Logga in
     $_SESSION["logged_in"] = true;
     $_SESSION["username"] = $username;
+    $messege = "Du loggade in.";
+  } else {
+    $messege = "Fel lösenord.";
   }
 }
 
@@ -39,5 +44,7 @@ if(isset($_SESSION["logged_in"])) {
        <button type="submit">Logga in</button>
      </form>
    <?php endif; ?>
+  <?php echo $messege; ?>
+
 </body>
 </html>
