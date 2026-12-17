@@ -8,8 +8,7 @@ if($_SERVER["REQUEST_METHOD"] === "POST") {
 $name = $_POST["name"];
 $age = $_POST["age"];
 
-$sql = "INSERT INTO Konton (name, age)
-VALUES ('$name', '$age')";
+$sql = "SELECT * FROM Konton";
 
 $conn->query($sql);
 
