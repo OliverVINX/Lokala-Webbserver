@@ -8,7 +8,7 @@ $name = $_POST["name"];
 $age = $_POST["age"];
 
 $sql = "INSERT INTO Konton (name, age)
-VALUES ('$username', '$age')";
+VALUES ('$name', '$age')";
 
 $conn->query($sql);
 
