@@ -5,10 +5,11 @@
 $conn = new mysqli("localhost", "oliver", "ABC123_", "Samling"); //Connection
 
 $username = $_POST["name"];
+$admin = $_POST["admin"];
 $age = $_POST["age"];
 
 $sql = "INSERT INTO Konton (name, admin, age)
-VALUES ('$name', '$age')";
+VALUES ('$username', '$admin', '$age')";
 
 $conn->query($sql);
 
@@ -25,7 +26,8 @@ $conn->query($sql);
 
 <form action="index.php" method="POST">
   <input type="text" name="name">
-  <input type="age" name="age">
+  <input type="text" name="admin">
+  <input type="text" name="age">
   <button type="submit">REGISTER</button>
 </form>  
 </body>
