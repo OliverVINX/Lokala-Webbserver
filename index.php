@@ -4,8 +4,8 @@
 
 $conn = new mysqli("localhost", "oliver", "ABC123_", "Samling"); //Connection
 
-$sql = "INSERT INTO Konton (name, age)
-VALUES ('test_1', '12345')";
+$sql = "INSERT INTO Konton (name, admin, age)
+VALUES ('Tuva', '0', '9' )";
 
 $conn->query($sql);
 
