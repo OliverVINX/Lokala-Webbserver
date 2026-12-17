@@ -1,10 +1,18 @@
 <?php
 
-
+ini_set('display_errors', 1);
+ini_set('display_startup_errors', 1);
+error_reporting(E_ALL);
 
 $conn = new mysqli("localhost", "oliver", "ABC123_", "Samling"); //Connection
 
+$name = $_POST["name"];
+$age = $_POST["age"];
 
+$sql = "INSERT INTO Konton (name, age)
+VALUES ('$name', '$age')";
+
+$conn->query($sql);
 
 ?>
 
