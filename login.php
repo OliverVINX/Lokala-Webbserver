@@ -3,6 +3,8 @@
 
 $conn = new mysqli("localhost", "oliver", "ABC123_", "Samling"); //Connection
 
+if($_SERVER["REQUEST_METHOD"] === "POST") {
+
 $name = $_POST["name"];
 $age = $_POST["age"];
 
@@ -11,6 +13,7 @@ VALUES ('$name', '$age')";
 
 $conn->query($sql);
 
+}
 ?>
 
 <!DOCTYPE html>
