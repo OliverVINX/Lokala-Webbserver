@@ -1,5 +1,5 @@
 <?php
-
+session_start();
 
 $conn = new mysqli("localhost", "oliver", "ABC123_", "Samling"); //Connection
 
@@ -14,6 +14,10 @@ $sql = "SELECT * FROM Konton";
 $result = $conn->query($sql);
 
 echo $result->num_rows;
+if($result->num_rows === 1) {
+  $_SESSION["logged_in"] = true;
+  echo "Du har loggat in!";
+}
 
 
 }
