@@ -4,13 +4,7 @@
 
 $conn = new mysqli("localhost", "oliver", "ABC123_", "Samling"); //Connection
 
-$name = $_POST["name"];
-$age = $_POST["age"];
 
-$sql = "INSERT INTO Konton (name, age)
-VALUES ('$name', '$age')";
-
-$conn->query($sql);
 
 ?>
 
