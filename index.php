@@ -2,9 +2,9 @@
 
 
 
-$conn = new mysqli("localhost", "oliver1", "ABC123_", "Samling"); //Connection
+$conn = new mysqli("localhost", "oliver", "ABC123_", "Samling"); //Connection
 
-$sql "INSERT INTO Konton (name, age)
+$sql = "INSERT INTO Konton (name, age)
 VALUES ('test_1', '12345')";
 
 $conn->query($sql);
