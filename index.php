@@ -1,18 +1,3 @@
-<?php
-
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
-
-$conn = new mysqli("localhost", "oliver", "ABC123_", "Samling"); //Connection
-
-$name = $_POST["name"];
-$age = $_POST["age"];
-
-
-
-?>
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -21,11 +6,7 @@ $age = $_POST["age"];
   <title>Document</title>
 </head>
 <body>
-
-<form action="index.php" method="POST">
-  <input type="text" name="name">
-  <input type="text" name="age">
-  <button type="submit">REGISTER</button>
-</form>  
+  <a href="register.php">Register an account</a>
+  <a href="login.php">Login to existing account.</a>
 </body>
 </html>
