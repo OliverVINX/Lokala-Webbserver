@@ -19,6 +19,11 @@ $conn->query($sql);
   <title>Document</title>
 </head>
 <body>
-  
+
+<form action="index.php" method="POST">
+  <input type="text" name="name"
+  <input type="age" name="age">
+  <button type="submit">REGISTER</button>
+</form>  
 </body>
 </html>
