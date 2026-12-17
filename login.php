@@ -12,6 +12,8 @@ $sql = "SELECT * FROM Konton";
 
 $result = $conn->query($sql);
 
+echo $result->num_rows;
+
 }
 ?>
 
