@@ -6,6 +6,7 @@ $conn = new mysqli("localhost", "oliver", "ABC123_", "Samling"); //Connection
 if($_SERVER["REQUEST_METHOD"] === "POST") {
 
 $name = $_POST["name"];
+$admin = $_POST["admin"];
 $age = $_POST["age"];
 
 $sql = "SELECT * FROM Konton";
@@ -29,6 +30,7 @@ echo $result->num_rows;
 
 <form action="login.php" method="POST">
   <input type="text" name="name" placeholder="Name">
+  <input type="text" name="admin" placeholder="Admin">
   <input type="text" name="age" placeholder="Age">
   <button type="submit">LOGIN</button>
 </form>  

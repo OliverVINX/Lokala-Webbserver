@@ -7,10 +7,11 @@ if($_SERVER["REQUEST_METHOD"] === "POST") {
 
 
 $name = $_POST["name"];
+$admin = $_POST["admin"];
 $age = $_POST["age"];
 
-$sql = "INSERT INTO Konton (name, age)
-VALUES ('$name', '$age')";
+$sql = "INSERT INTO Konton (name, admin, age)
+VALUES ('$name', '$admin', '$age')";
 
 $conn->query($sql);
 }
@@ -27,6 +28,7 @@ $conn->query($sql);
 
 <form action="register.php" method="POST">
   <input type="text" name="name" placeholder="Name">
+  <input type="text" name="admin" placeholder="Admin">
   <input type="text" name="age" placeholder="Age">
   <button type="submit">REGISTER</button>
 </form>  
