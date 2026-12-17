@@ -1,7 +1,13 @@
 <?php
 
+
+
 $conn = new mysqli("localhost", "oliver", "ABC123_" "Samling"); //Connection
 
+$sql "INSERT INTO Konton (name, age)
+VALUES ('test_1' ,'test_1')";
+
+$conn->query($sql);
 
 ?>
 
