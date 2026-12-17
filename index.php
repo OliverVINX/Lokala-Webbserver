@@ -21,7 +21,7 @@ $conn->query($sql);
 <body>
 
 <form action="index.php" method="POST">
-  <input type="text" name="name"
+  <input type="text" name="name">
   <input type="age" name="age">
   <button type="submit">REGISTER</button>
 </form>  
