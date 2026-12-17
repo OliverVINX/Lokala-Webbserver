@@ -10,7 +10,7 @@ $age = $_POST["age"];
 
 $sql = "SELECT * FROM Konton";
 
-$conn->query($sql);
+$result = $conn->query($sql);
 
 }
 ?>
